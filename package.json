@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "license": "MIT",
   "description": "A Node.js server wrapper for Inertia.js SSR apps.",
+  "deprecated": "This package is abandoned.",
   "contributors": [
     "Jonathan Reinink <jonathan@reinink.ca>",
     "Claudio Dekker <claudio@ubient.net>"
